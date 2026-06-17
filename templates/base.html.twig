@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>{% block title %}Movie App{% endblock %}</title>
+    </head>
+    <body>
+        <nav>
+            <a href="{{ path('movie_index') }}">Список фильмов</a> |
+            <a href="{{ path('movie_random') }}">Случайный фильм</a>
+        </nav>
+        <hr>
+        {% block body %}{% endblock %}
+    </body>
+</html>
